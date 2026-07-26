@@ -1,0 +1,3 @@
+[submodule "stdatalog-pysdk"]
+	path = stdatalog-pysdk
+	url = https://github.com/STMicroelectronics/stdatalog-pysdk
