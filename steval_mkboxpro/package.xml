@@ -3,9 +3,14 @@
 <package format="3">
   <name>steval_mkboxpro</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>ROS 2 IMU publisher for STEVAL-MKBOXPRO inertial data.</description>
   <maintainer email="wagneraron@outlook.de">corvus</maintainer>
   <license>TODO: License declaration</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-serial</exec_depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>

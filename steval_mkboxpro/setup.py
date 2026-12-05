@@ -15,7 +15,7 @@ setup(
     zip_safe=True,
     maintainer='corvus',
     maintainer_email='wagneraron@outlook.de',
-    description='TODO: Package description',
+    description='ROS 2 IMU publisher for STEVAL-MKBOXPRO inertial data.',
     license='TODO: License declaration',
     extras_require={
         'test': [
@@ -24,7 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'steval_mkboxpro = steval_mkboxpro.steval_mkboxpro:main'
+            'steval_mkboxpro = steval_mkboxpro.steval_mkboxpro:main',
+            'steval_mkboxpro_imu = steval_mkboxpro.steval_mkboxpro:main',
         ],
     },
 )
